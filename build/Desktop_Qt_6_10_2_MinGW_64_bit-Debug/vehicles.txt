@@ -1,0 +1,40 @@
+Type: PassengerVehicle
+  model: Toyota Quantum
+  year: 2015
+  passengers: 15
+
+Type: TransportVehicle
+  model: Mercedes Actros
+  year: 2018
+  capacity: 10000
+
+Type: PassengerVehicle
+  model: VW Polo
+  year: 2019
+  passengers: 5
+
+Type: PassengerVehicle
+  model: Toyota Quantum
+  year: 2022
+  passengers: 15
+
+Type: TransportVehicle
+  model: Ford Ranger
+  year: 2021
+  capacity: 1200
+
+Type: TransportVehicle
+  model: Mercedes Actros
+  year: 2020
+  capacity: 25000
+
+Type: PassengerVehicle
+  model: Old Car
+  year: 2000
+  passengers: 4
+
+Type: TransportVehicle
+  model: Future Truck
+  year: 2026
+  capacity: 5000
+
